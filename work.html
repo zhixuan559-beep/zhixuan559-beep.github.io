@@ -148,5 +148,8 @@
   </div>
 </footer>
 
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver'in window))return;var els=document.querySelectorAll('.card,.tier,.step,.work-item,.faq-item,.cta,.notebook-card');els.forEach(function(e){e.classList.add('reveal')});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
 </body>
 </html>
