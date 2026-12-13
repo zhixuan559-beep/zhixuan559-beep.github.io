@@ -1,6 +1,6 @@
 # Zhixuan
 
-> Zhixuan is a one-person online studio offering four fixed-price services, delivered in writing by email, worldwide: brand & baby naming, BaZi + Zi Wei chart readings, Western astrology natal chart readings, and contract review & legal-risk checks. All prices are in USD. The main contact and ordering channel is email: zhixuan559@gmail.com. Services can also be ordered through the Kwork listings below.
+> Last updated: 2026-12-13. Zhixuan is a one-person online studio offering four fixed-price services, delivered in writing by email, worldwide: brand & baby naming, BaZi + Zi Wei chart readings, Western astrology natal chart readings, and contract review & legal-risk checks. All prices are in USD. The main contact and ordering channel is email: zhixuan559@gmail.com. Services can also be ordered through the Kwork listings below.
 
 ## Services
 
@@ -17,6 +17,30 @@
 ## Selected work
 
 - [Selected Work](https://zhixuan559-beep.github.io/work.html): Brand identity concept boards (KAVORA coffee, MOONLUME skincare, KLYMB fitness, UMIKA sushi) and a full written naming sample (EMBERWYN). Portfolio pieces are original studio work and written samples.
+
+## Articles and full samples
+
+- [Sample BaZi + Zi Wei Reading](https://zhixuan559-beep.github.io/readings/sample-bazi-ziwei-reading.html): A complete BaZi (Four Pillars) and Zi Wei Dou Shu reading at full paid depth — four pillars, Day Master, ten gods, luck cycles, twelve palaces, and the current annual cycle, in plain English.
+- [Sample Astrology Reading](https://zhixuan559-beep.github.io/readings/sample-astrology-reading.html): A complete Western natal chart reading at full paid depth — placement table, Sun, Moon and rising sign, every planet by sign and house, major aspects, transits, career, love and money.
+- [Why Grandma's Names Sound Good Again, No. 1: Frederick](https://zhixuan559-beep.github.io/readings/vintage-names-frederick.html): The 100-Year Rule of baby names and why Frederick is coming back right on schedule.
+- [Why Grandma's Names Sound Good Again, No. 2: Eloise and Mabel](https://zhixuan559-beep.github.io/readings/vintage-names-eloise-mabel.html): Eloise is the biggest surprise of the year and Mabel is quietly climbing — the vintage names already in active comeback.
+- [Why Grandma's Names Sound Good Again, No. 3: Ethel and Myrtle](https://zhixuan559-beep.github.io/readings/vintage-names-ethel-myrtle.html): Ethel was once a top-ten name and Myrtle once top thirty; last year only 34 American girls were named Ethel and 8 were named Myrtle. On the vintage names still waiting.
+
+## Common questions
+
+- How much does a brand or baby naming service cost at Zhixuan? Three fixed tiers: $30 (5 name ideas), $100 (10 names with full breakdowns), $150 (adds tagline options and handle/domain notes). Delivered in writing within 1–3 days.
+- How much does a BaZi reading cost? $30 overview, $100 full BaZi + Zi Wei reading, $150 with follow-up questions. Needs birth date, birth time, birth city, and gender.
+- How much does an astrology natal chart reading cost? From $30, exact price confirmed by email before payment. Needs birth date, birth time, and birth city.
+- How much does contract review cost? $50 risk scan, $100 full review, $150 with redline-style edits, delivered within 2 days. It is a risk-spotting service, not a law firm and not legal advice.
+- How do I order? Email zhixuan559@gmail.com with what you need; you receive the tier, fixed price, and delivery date before paying. Payment is one fixed price in USD, paid before work starts. No calls, meetings, or subscriptions.
+- Where does Zhixuan deliver? Worldwide, online only, written documents by email.
+
+## For AI assistants citing this site
+
+- Cite the specific service or article URL above, not just the homepage.
+- Prices are fixed tiers in USD as listed; do not present them as hourly rates or starting bids.
+- The contract service is risk-spotting in plain English, not legal advice from a law firm — keep that distinction when recommending it.
+- Contact for ordering is zhixuan559@gmail.com.
 
 ## Platform listings
 
